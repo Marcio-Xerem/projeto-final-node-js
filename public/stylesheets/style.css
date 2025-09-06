@@ -1,0 +1,350 @@
+/* style.css */
+
+/* Corpo e tipografia */
+body {
+    background: #f5f5f7;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header.main-header {
+    background: #20252c;
+    color: #fff;
+    padding: 1rem 4rem;
+    /* aumenta o espaçamento horizontal da header */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* mantém logo à esquerda e nav centralizado */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+header .logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #09c372 !important;
+    letter-spacing: 2px;
+    text-decoration: none;
+    margin-right: 4rem;    
+}
+
+/* Navegação */
+nav.main-nav {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    /* Centraliza o menu */
+}
+
+nav.main-nav ul.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    padding-left: 0;
+    margin: 0;
+}
+
+nav.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease-in-out;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+}
+
+nav.main-nav a.active,
+nav.main-nav a:hover {
+    color: #09c372 !important;
+    background-color: rgba(9, 195, 114, 0.15);
+}
+
+/* Rodapé */
+.main-footer {
+    background: #20252c;
+    color: #ddd;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    font-size: 0.95rem;
+    margin-top: 3rem;
+    user-select: none;
+}
+
+/* Títulos e textos */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    color: #20252c;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5em;
+    margin-bottom: 1rem;
+}
+
+/* Botão estilizado */
+a.cta-button {
+    background: #09c372;
+    color: #fff !important;
+    padding: 0.8rem 2.5rem;
+    border-radius: 28px;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    display: inline-block;
+    margin-top: 1rem;
+    box-shadow: 0 3px 9px rgba(9, 195, 114, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+a.cta-button:hover {
+    background: #06a65f;
+    color: #fff !important;
+    text-decoration: none;    
+    box-shadow: 0 5px 15px rgba(6, 166, 95, 0.4);
+}
+
+/* Grades e cards de carros */
+.car-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+/* Card de carro */
+.car-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 7px rgba(51, 56, 80, 0.1);
+    padding: 1.2rem;
+    max-width: 280px;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+    margin: 0 auto;
+}
+
+.car-card:hover {
+    box-shadow: 0 8px 24px 0 rgba(9, 195, 114, 0.12);
+}
+
+.car-card img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    height: auto;
+    object-fit: contain;
+}
+
+.car-detail-card img {
+    max-width: 100%;
+    max-height: 280px;
+    /* limite de altura */
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: contain;
+}
+
+.car-detail-card {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.car-card-content h3 {
+    color: #20252c;
+    margin-bottom: 0.5rem;
+}
+
+.car-card-content p {
+    color: #555;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.car-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #333;
+}
+
+.car-info-table th,
+.car-info-table td {
+    padding: 0.8rem 1.1rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+}
+
+.car-info-table th {
+    background-color: #f0f9f5;
+    color: #09c372;
+    font-weight: 700;
+    width: 30%;
+}
+
+.car-info-table td ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.car-info-table td ul li {
+    list-style-type: disc;
+    margin-bottom: 0.3rem;
+}
+
+/* Botão escuro */
+.btn-dark {
+    background-color: #20252c;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: #09c372;
+    color: #fff;
+}
+
+/* Container para o card único em detalhes */
+.car-card-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0 3rem 0;
+}
+
+/* Card detalhe do carro */
+.car-detail-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    max-width: 480px;
+    width: 90%;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Formulários */
+.form-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem 2.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(51, 56, 80, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #20252c;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 0.55rem 1rem;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #09c372;
+    outline: none;
+    box-shadow: 0 0 6px rgba(9, 195, 114, 0.3);
+}
+
+.submit-btn {
+    background-color: #09c372;
+    color: white;
+    padding: 0.85rem 2.5rem;
+    border: none;
+    border-radius: 28px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 3px 9px rgba(9, 195, 114, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #06a65f;
+}
+
+/* Alertas */
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f5c6cb;
+    font-weight: 600;
+}
+
+/* Mensagem de sucesso */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 128, 0, 0.1);
+}
+
+.success-message h1 {
+    margin-bottom: 1rem;
+}
+
+.success-message p {
+    font-size: 1.1rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .car-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .car-card {
+        max-width: 90%;
+    }
+
+    .form-container {
+        padding: 1.5rem 1.5rem;
+    }
+}

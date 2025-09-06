@@ -1,0 +1,32 @@
+extends layout
+
+block content
+  h1.text-center.mb-5= title
+
+  .car-card-container
+    .car-detail-card
+      img(src=carro.URL_imagem, alt="Imagem do " + carro.nome)
+      .car-card-content
+        h3= carro.nome
+
+        table.car-info-table
+          tbody
+            tr
+              th Consumo
+              td= carro.consumo
+            tr
+              th Capacidade
+              td= carro.capacidade
+            tr
+              th Preço
+              - var precoFormatado = carro.preco.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+              td= precoFormatado            
+            tr
+              th Características
+              td
+                ul
+                  each caracteristica in carro.caracteristicas
+                    li= caracteristica
+
+  a.btn.btn-primary.mt-4(href="/cadastro-comprador?carro=" + encodeURIComponent(carro.nome)) Quero Reservar este Carro
+

@@ -1,0 +1,13 @@
+extends layout
+
+block content
+  .success-message
+    h1.mb-3= title
+    p 
+      strong Olá, #{nome}!
+    p Recebemos seu interesse no modelo 
+      strong #{carro}
+      | . Nossa equipe de especialistas entrará em contato em breve com mais informações.
+    p Agradecemos por escolher a E-Cars!
+    
+    a(href="/carros").btn.btn-primary.mt-4 Voltar aos Modelos

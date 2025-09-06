@@ -1,0 +1,144 @@
+{
+  "carros": [
+    {
+      "id": 1,
+      "nome": "E-Mini Spark",
+      "consumo": "15 kWh/100km",
+      "capacidade": "2 lugares",
+      "preco": 95000,
+      "URL_imagem": "/images/carros/e-mini-spark.jpg",
+      "caracteristicas": [
+        "Compacto urbano",
+        "Autonomia 280 km",
+        "Carregamento rápido em 30 min"
+      ],
+      "estoque": 5
+    },
+    {
+      "id": 2,
+      "nome": "Volt Runner",
+      "consumo": "18 kWh/100km",
+      "capacidade": "5 lugares",
+      "preco": 155000,
+      "URL_imagem": "/images/carros/volt-runner.jpg",
+      "caracteristicas": [
+        "SUV médio",
+        "Autonomia 420 km",
+        "Conectividade total com smartphone"
+      ],
+      "estoque": 3
+    },
+    {
+      "id": 3,
+      "nome": "Thunder X1",
+      "consumo": "22 kWh/100km",
+      "capacidade": "2 lugares",
+      "preco": 320000,
+      "URL_imagem": "/images/carros/thunder-x1.jpg",
+      "caracteristicas": [
+        "Esportivo elétrico",
+        "0-100 km/h em 3,2s",
+        "Autonomia 450 km"
+      ],
+      "estoque": 1
+    },
+    {
+      "id": 4,
+      "nome": "EcoVan 7",
+      "consumo": "25 kWh/100km",
+      "capacidade": "7 lugares",
+      "preco": 210000,
+      "URL_imagem": "/images/carros/ecovan-7.jpg",
+      "caracteristicas": [
+        "Minivan familiar",
+        "Autonomia 380 km",
+        "Portas automáticas"
+      ],
+      "estoque": 2
+    },
+    {
+      "id": 5,
+      "nome": "Ecomini",
+      "consumo": "14 kWh/100km",
+      "capacidade": "4 lugares",
+      "preco": 88000,
+      "URL_imagem": "/images/carros/ecomini.jpg",
+      "caracteristicas": [
+        "Hatch compacto",
+        "Autonomia 260 km",
+        "Estilo moderno e colorido"
+      ],
+      "estoque": 0
+    },
+    {
+      "id": 6,
+      "nome": "AeroLux GT",
+      "consumo": "21 kWh/100km",
+      "capacidade": "4 lugares",
+      "preco": 285000,
+      "URL_imagem": "/images/carros/aerolux-gt.jpg",
+      "caracteristicas": [
+        "Coupé de luxo",
+        "Autonomia 500 km",
+        "Painel holográfico"
+      ],
+      "estoque": 2
+    },
+    {
+      "id": 7,
+      "nome": "Terra SUV Pro",
+      "consumo": "20 kWh/100km",
+      "capacidade": "5 lugares",
+      "preco": 180000,
+      "URL_imagem": "/images/carros/terra-suv-pro.jpg",
+      "caracteristicas": [
+        "SUV robusto",
+        "Autonomia 410 km",
+        "Tração 4x4 elétrica"
+      ],
+      "estoque": 4
+    },
+    {
+      "id": 8,
+      "nome": "Urban Cruiser",
+      "consumo": "12 kWh/100km",
+      "capacidade": "2 lugares",
+      "preco": 72000,
+      "URL_imagem": "/images/carros/urban-cruiser.jpg",
+      "caracteristicas": [
+        "Microcarro",
+        "Autonomia 200 km",
+        "Ideal para cidades"
+      ],
+      "estoque": 7
+    },
+    {
+      "id": 9,
+      "nome": "Aurora Prime",
+      "consumo": "19 kWh/100km",
+      "capacidade": "5 lugares",
+      "preco": 230000,
+      "URL_imagem": "/images/carros/aurora-prime.jpg",
+      "caracteristicas": [
+        "Sedã premium",
+        "Autonomia 520 km",
+        "Condução autônoma nível 3"
+      ],
+      "estoque": 1
+    },
+    {
+      "id": 10,
+      "nome": "EcoTruck Lite",
+      "consumo": "28 kWh/100km",
+      "capacidade": "2 lugares",
+      "preco": 260000,
+      "URL_imagem": "/images/carros/ecotruck-lite.jpg",
+      "caracteristicas": [
+        "Utilitário elétrico",
+        "Autonomia 450 km",
+        "Excelente espaço interno"
+      ],
+      "estoque": 1
+    }
+  ]
+}

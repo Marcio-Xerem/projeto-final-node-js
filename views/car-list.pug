@@ -1,0 +1,16 @@
+extends layout
+
+block content
+  h1.text-center.mb-5= title
+  
+  if erro
+    .alert.alert-danger.error-message= erro
+
+  .car-grid
+    each carro in carros
+      .car-card
+        img(src=carro.URL_imagem, alt="Imagem do " + carro.nome)
+        .car-card-content
+          h3= carro.nome
+          p Consumo: #{carro.consumo}
+          a(href=`/carros/${carro.nome.toLowerCase().replace(/\s+/g, '-')}`).btn.btn-dark Ver Detalhes

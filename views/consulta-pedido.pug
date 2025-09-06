@@ -1,0 +1,25 @@
+extends layout
+
+block content
+  h1= title
+
+  if mensagem
+    p.alert.alert-success= mensagem
+
+  if erro
+    p.alert.alert-danger= erro
+
+  if exibirCadastroFila
+    a.btn.btn-primary.mt-3(href=`/cadastro-comprador?carro=${encodeURIComponent(carro)}`) Fazer Cadastro na Fila de Espera
+
+  if !mensagem || exibirCadastroFila === false
+    form(action="/consulta-pedido", method="post")
+      .form-group
+        label(for="email") E-mail
+        input.form-control(type="email", name="email", id="email", required)
+
+      .form-group
+        label(for="senha") Senha
+        input.form-control(type="password", name="senha", id="senha", required)
+
+      button.btn.btn-primary(type="submit") Consultar Pedido

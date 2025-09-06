@@ -1,0 +1,127 @@
+extends layout
+
+block content
+  .form-container
+    h1= title
+    h4 Você está a um passo de reservar
+      strong #{carro}
+
+    if avisoEstoqueZerado
+      p.alert.alert-warning= avisoEstoqueZerado
+
+      // Formulário para cadastro na fila de espera
+      form(action="/cadastro-comprador", method="post", enctype="multipart/form-data", onsubmit="return validaCadastro()")
+        input(type="hidden", name="txtcarro", value=carro)
+        input(type="hidden", name="filaEsperando", value="true")
+
+        .form-group
+          label(for="txtnome") Nome Completo
+          input.form-control(type="text", id="txtnome", name="txtnome", required)
+
+        .form-group
+          label(for="txtemail") E-mail
+          input.form-control(type="email", id="txtemail", name="txtemail", required)
+
+        .form-group
+          label(for="txttelefone") Telefone
+          input.form-control(type="text", id="txttelefone", name="txttelefone", placeholder="(XX) XXXXX-XXXX")
+
+        .form-group
+          label(for="txtendereco") Endereço
+          input.form-control(type="text", id="txtendereco", name="txtendereco", required)
+
+        .form-group
+          label(for="txtrenda") Renda Mensal
+          input.form-control(type="number", id="txtrenda", name="txtrenda", step="0.01", required)
+
+        .form-group
+          label(for="img_identidade") Imagem do documento (frente)
+          input.form-control(type="file", id="img_identidade", name="img_identidade", required)
+
+        .form-group
+          label(for="txtsenha") Senha
+          input.form-control(type="password", id="txtsenha", name="txtsenha", required)
+
+        button.btn.btn-primary.mt-3(type="submit") Enviar cadastro para fila de espera
+
+    else
+      if erro
+        p.alert.alert-danger= erro
+
+      // Formulário padrão para cadastro normal
+      form(action="/cadastro-comprador", method="post", enctype="multipart/form-data", onsubmit="return validaCadastro()")
+        input(type="hidden", name="txtcarro", value=carro)
+        input(type="hidden", name="filaEsperando", value="false")
+
+        .form-group
+          label(for="txtnome") Nome Completo
+          input.form-control(type="text", id="txtnome", name="txtnome", required)
+
+        .form-group
+          label(for="txtemail") E-mail
+          input.form-control(type="email", id="txtemail", name="txtemail", required)
+
+        .form-group
+          label(for="txttelefone") Telefone
+          input.form-control(type="text", id="txttelefone", name="txttelefone", placeholder="(XX) XXXXX-XXXX")
+
+        .form-group
+          label(for="txtendereco") Endereço
+          input.form-control(type="text", id="txtendereco", name="txtendereco", required)
+
+        .form-group
+          label(for="txtrenda") Renda Mensal
+          input.form-control(type="number", id="txtrenda", name="txtrenda", step="0.01", required)
+
+        .form-group
+          label(for="img_identidade") Imagem do documento (frente)
+          input.form-control(type="file", id="img_identidade", name="img_identidade", required)
+
+        .form-group
+          label(for="txtsenha") Senha
+          input.form-control(type="password", id="txtsenha", name="txtsenha", required)
+
+        button.submit-btn(type="submit") Enviar
+
+  //- Validações de cadastro:
+  script.
+    function validaCadastro() {
+      const telefone = document.getElementById('txttelefone').value.replace(/\D/g, '');
+      if (telefone.length < 10 || telefone.length > 11) {
+        alert('Telefone inválido. Insira pelo menos 10 dígitos.');
+        return false;
+      }
+
+      const renda = parseFloat(document.getElementById('txtrenda').value);
+      if (isNaN(renda) || renda <= 0) {
+        alert('Renda deve ser um valor positivo.');
+        return false;
+      }
+
+      const senha = document.getElementById('txtsenha').value;
+      if (!senha) {
+        alert('Senha é obrigatória.');
+        return false;
+      }
+
+      const imgInput = document.getElementById('img_identidade');
+      if (imgInput.files.length === 0) {
+        alert('Favor enviar uma imagem do documento de identidade.');
+        return false;
+      }
+
+      const file = imgInput.files[0];
+      const validTypes = ['image/jpeg', 'image/png'];
+      if (!validTypes.includes(file.type)) {
+        alert('Apenas arquivos JPEG ou PNG são permitidos.');
+        return false;
+      }
+
+      const maxSizeMB = 2;
+      if (file.size > maxSizeMB * 1024 * 1024) {
+        alert(`O tamanho da imagem deve ser menor que ${maxSizeMB}MB.`);
+        return false;
+      }
+
+      return true;
+    }
